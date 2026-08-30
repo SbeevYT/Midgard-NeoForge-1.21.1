@@ -28,7 +28,9 @@
         }
       }
     },
-    "leaves_target": [],
+    "leaves_target": [
+      "midgard:aspen_leaves"
+    ],
     "log_provider": {
       "type": "minecraft:simple_state_provider",
       "state": {
@@ -38,12 +40,15 @@
         }
     }
     },
-    "log_target": [],
+    "log_target": [
+      "midgard:aspen_trunk",
+      "midgard:rough_aspen_trunk",
+      "midgard:aspen_branch"
+    ],
     "place_from_nbt": [
         "midgard:aspen_trunk",
         "midgard:rough_aspen_trunk",
-        "midgard:aspen_branch",
-        "midgard:aspen_leaves"
+        "midgard:aspen_branch"
     ]
 }
 }

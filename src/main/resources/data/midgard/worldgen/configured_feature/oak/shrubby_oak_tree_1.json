@@ -33,7 +33,9 @@
         }
       }
     },
-    "leaves_target": [],
+    "leaves_target": [
+      "minecraft:oak_leaves"
+    ],
     "log_provider": {
       "type": "minecraft:simple_state_provider",
       "state": {
@@ -43,13 +45,17 @@
         }
     }
     },
-    "log_target": [],
+    "log_target": [
+      "midgard:oak_trunk",
+      "midgard:oak_branch",
+      "minecraft:oak_log",
+      "minecraft:oak_wood"
+    ],
     "place_from_nbt": [
         "midgard:oak_trunk",
         "midgard:oak_branch",
         "minecraft:oak_log",
-        "minecraft:oak_wood",
-        "minecraft:oak_leaves"
+        "minecraft:oak_wood"
     ]
 }
 }

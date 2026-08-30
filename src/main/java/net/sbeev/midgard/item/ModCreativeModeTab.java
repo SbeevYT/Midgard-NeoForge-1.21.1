@@ -60,6 +60,7 @@ public class ModCreativeModeTab {
                         output.accept(ModItems.PINE_BOAT.get());
                         output.accept(ModItems.PINE_CHEST_BOAT.get());
                         output.accept(ModBlocks.PINE_LEAVES.get());
+                        output.accept(ModBlocks.LIGHT_PINE_LEAVES.get());
                         output.accept(ModBlocks.FALLEN_NEEDLES.get());
                         output.accept(ModBlocks.FALLEN_NEEDLE_BLOCK.get());
                         output.accept(ModBlocks.PINE_SAPLING.get());

@@ -20,7 +20,7 @@
     "leaves_provider": {
       "type": "minecraft:simple_state_provider",
       "state": {
-        "Name": "minecraft:spruce_leaves",
+        "Name": "midgard:pine_leaves",
         "Properties": {
           "distance": "7",
           "persistent": "false",
@@ -50,8 +50,7 @@
         "midgard:pine_trunk",
         "midgard:pine_branch",
         "midgard:pine_log",
-        "midgard:pine_wood",
-        "midgard:pine_leaves"
+        "midgard:pine_wood"
     ]
 }
 }

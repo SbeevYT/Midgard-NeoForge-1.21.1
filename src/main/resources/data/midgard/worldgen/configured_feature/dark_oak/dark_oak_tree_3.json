@@ -27,7 +27,9 @@
         }
       }
     },
-    "leaves_target": [],
+    "leaves_target": [
+      "minecraft:dark_oak_leaves"
+    ],
     "log_provider": {
       "type": "minecraft:simple_state_provider",
       "state": {
@@ -37,11 +39,15 @@
         }
       }
     },
-    "log_target": [],
+    "log_target": [
+      "midgard:dark_oak_trunk",
+      "midgard:dark_oak_branch",
+      "minecraft:dark_oak_log",
+      "minecraft:dark_oak_wood"
+    ],
     "place_from_nbt": [
       "midgard:dark_oak_trunk",
       "midgard:dark_oak_branch",
-      "minecraft:dark_oak_leaves",
       "minecraft:dark_oak_log",
       "minecraft:dark_oak_wood"
     ]

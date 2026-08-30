@@ -28,7 +28,9 @@
         }
       }
     },
-    "leaves_target": [],
+    "leaves_target": [
+      "minecraft:spruce_leaves"
+    ],
     "log_provider": {
       "type": "minecraft:simple_state_provider",
       "state": {
@@ -38,11 +40,15 @@
         }
     }
     },
-    "log_target": [],
+    "log_target": [
+      "midgard:spruce_trunk",
+      "midgard:spruce_branch",
+      "minecraft:spruce_wood",
+      "minecraft:spruce_log"
+    ],
     "place_from_nbt": [
         "midgard:spruce_trunk",
         "midgard:spruce_branch",
-        "minecraft:spruce_leaves",
         "minecraft:spruce_wood",
         "minecraft:spruce_log"
     ]

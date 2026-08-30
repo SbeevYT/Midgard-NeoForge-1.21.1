@@ -19,7 +19,7 @@
     "leaves_provider": {
       "type": "minecraft:simple_state_provider",
       "state": {
-        "Name": "minecraft:spruce_leaves",
+        "Name": "midgard:aspen_leaves",
         "Properties": {
           "distance": "7",
           "persistent": "false",
@@ -27,7 +27,9 @@
         }
       }
     },
-    "leaves_target": [],
+    "leaves_target": [
+      "midgard:aspen_leaves"
+    ],
     "log_provider": {
       "type": "minecraft:simple_state_provider",
       "state": {
@@ -37,11 +39,15 @@
         }
       }
     },
-    "log_target": [],
+    "log_target": [
+      "midgard:aspen_trunk",
+      "midgard:aspen_branch",
+      "midgard:aspen_log",
+      "midgard:aspen_wood"
+    ],
     "place_from_nbt": [
       "midgard:aspen_trunk",
       "midgard:aspen_branch",
-      "midgard:aspen_leaves",
       "midgard:aspen_log",
       "midgard:aspen_wood"
     ]

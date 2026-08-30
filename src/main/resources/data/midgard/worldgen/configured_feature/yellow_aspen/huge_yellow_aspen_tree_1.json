@@ -28,7 +28,9 @@
         }
       }
     },
-    "leaves_target": [],
+    "leaves_target": [
+      "midgard:yellow_aspen_leaves"
+    ],
     "log_provider": {
       "type": "minecraft:simple_state_provider",
       "state": {
@@ -38,7 +40,17 @@
         }
     }
     },
-    "log_target": [],
+    "log_target": [
+      "midgard:aspen_trunk",
+      "midgard:rough_aspen_trunk",
+      "midgard:furrowed_aspen_trunk",
+      "midgard:aspen_branch",
+      "midgard:rough_aspen_branch",
+      "midgard:aspen_log",
+      "midgard:aspen_wood",
+      "midgard:rough_aspen_log",
+      "midgard:furrowed_aspen_log"
+    ],
     "place_from_nbt": [
         "midgard:aspen_trunk",
         "midgard:rough_aspen_trunk",
@@ -48,8 +60,7 @@
         "midgard:aspen_log",
         "midgard:aspen_wood",
         "midgard:rough_aspen_log",
-        "midgard:furrowed_aspen_log",
-        "midgard:yellow_aspen_leaves"
+        "midgard:furrowed_aspen_log"
     ]
 }
 }

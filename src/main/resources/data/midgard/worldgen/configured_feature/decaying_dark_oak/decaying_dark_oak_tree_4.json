@@ -46,11 +46,6 @@
       "minecraft:dark_oak_log",
       "minecraft:dark_oak_wood"
     ],
-    "place_from_nbt": [
-      "midgard:dark_oak_trunk",
-      "midgard:dark_oak_branch",
-      "minecraft:dark_oak_log",
-      "minecraft:dark_oak_wood"
-    ]
+    "place_from_nbt": []
 }
 }

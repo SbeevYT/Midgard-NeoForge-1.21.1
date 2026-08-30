@@ -29,7 +29,9 @@
         }
       }
     },
-    "leaves_target": [],
+    "leaves_target": [
+      "midgard:pine_leaves"
+    ],
     "log_provider": {
       "type": "minecraft:simple_state_provider",
       "state": {
@@ -39,11 +41,15 @@
         }
     }
     },
-    "log_target": [],
+    "log_target": [
+      "midgard:pine_trunk",
+      "midgard:pine_branch",
+      "midgard:pine_wood",
+      "midgard:pine_log"
+    ],
     "place_from_nbt": [
         "midgard:pine_trunk",
         "midgard:pine_branch",
-        "midgard:pine_leaves",
         "midgard:pine_wood",
         "midgard:pine_log"
     ]
