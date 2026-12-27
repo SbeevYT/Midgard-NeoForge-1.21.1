@@ -6,7 +6,11 @@
   "refmap": "midgard.refmap.json",
   "mixins": [
     "TreeFromStructureNBTFeatureMixin",
-    "LeavesBlockMixin"
+    "LeavesBlockMixin",
+    "HolderReferenceAccessor",
+    "MappedRegistryMixin",
+    "RegistryDataLoaderLoaderAccessor",
+    "RegistryDataLoaderMixin"
   ],
   "injectors": {
     "defaultRequire": 1
